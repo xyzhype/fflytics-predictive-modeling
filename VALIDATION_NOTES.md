@@ -15,4 +15,8 @@ The public code and example data were prepared for this portfolio. They illustra
 
 Use clearly defined eligible samples and consistent scoring. Preserve prediction timestamps before outcomes are known, report forecast coverage, and distinguish historical validation from live testing. Repeated observations from the same players or weeks can limit statistical independence. Compare competing systems only on matched observations and comparable information cutoffs. This repository makes no competitor-performance claim.
 
-No real forecast pairs or internal product performance statistics are included.
+No real forecast pairs are included. Only the approved aggregate historical snapshot is public.
+
+## Archived historical snapshot
+
+Recorded in an internal validation output dated September 22, 2026: 3,183 RB/WR/TE player-week observations; MAE 4.52 fantasy points; RMSE 6.14; Spearman 0.641. The pooled early-season evaluation spans 2024 and 2025 Weeks 1–5 and available 2026 Weeks 1–2, using training data preceding each test season as described by the source. Values are rounded as printed. The private model and prediction pairs are excluded, so the historical statistics are documented rather than independently reproducible here.

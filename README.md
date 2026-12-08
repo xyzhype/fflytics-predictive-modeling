@@ -2,7 +2,7 @@
 
 **An independently developed fantasy-football forecasting project, with a public portfolio focused on the evaluation of predictions.**
 
-FFlytics translates statistical forecasts into weekly player rankings and lineup decision support. My work includes model development, historical validation, forecast-error analysis, and communicating uncertainty to users. The forecasting implementation and internal accuracy results remain private.
+FFlytics translates statistical forecasts into weekly player rankings and lineup decision support. My work includes model development, historical validation, forecast-error analysis, and communicating uncertainty to users. The forecasting implementation remains private; selected aggregate historical results are shared below.
 
 ## What this project demonstrates
 
@@ -11,6 +11,19 @@ FFlytics translates statistical forecasts into weekly player rankings and lineup
 - Interpreting model bias, large misses, and evaluation-sample differences.
 - Separating historical validation from prospective performance claims.
 - Communicating analytical methods while protecting commercial intellectual property.
+
+## Archived historical validation
+
+The following aggregate results come from one archived early-season model evaluation, recorded September 22, 2026. The pooled sample contains RB, WR, and TE player-week observations across Weeks 1–5 of 2024 and 2025 and available Weeks 1–2 of 2026. The source describes training on data preceding each test season.
+
+| Measure | Reported value |
+| --- | ---: |
+| Player-week observations | 3,183 |
+| MAE (fantasy points) | 4.52 |
+| RMSE (fantasy points) | 6.14 |
+| Spearman rank correlation | 0.641 |
+
+These are internally reported historical out-of-sample results, not current live-season accuracy or an independently certified benchmark. Repeated player-weeks are not independent players. Spearman 0.641 does not mean 64.1% accuracy. The underlying forecasts and model remain private, so this public checkout cannot independently reproduce these historical statistics. No claim of superiority to another service is made.
 
 ## Public evaluation example
 
@@ -41,5 +54,6 @@ A correlation is not a percentage-accuracy measure. A higher correlation does no
 - `examples/synthetic_forecasts.csv`: clearly labeled synthetic data.
 - `results/synthetic_demo_metrics.json`: reproducible example output, not product performance.
 - `VALIDATION_NOTES.md`: evaluation design principles and scope.
+- `historical_validation_summary.csv`: the approved aggregate historical snapshot, distinct from the synthetic demonstration.
 
-This public repository contains no FFlytics prediction formulas, feature definitions, learned coefficients, model artifacts, proprietary ranking logic, data pipelines, production code, real forecast rows, or internal validation statistics. Evaluation-metric formulas in the example are standard statistical definitions, not FFlytics prediction formulas.
+This public repository contains no FFlytics prediction formulas, feature definitions, learned coefficients, model artifacts, proprietary ranking logic, data pipelines, production code, real forecast rows. Evaluation-metric formulas in the example are standard statistical definitions, not FFlytics prediction formulas.
